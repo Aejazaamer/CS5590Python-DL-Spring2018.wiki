@@ -51,7 +51,8 @@ while True:
 
 
 ## 2. Code to find the middle word, longest word and reverse the sentence.
- 
+
+
 
 
 ## 3. Code to find triplets from a given list.

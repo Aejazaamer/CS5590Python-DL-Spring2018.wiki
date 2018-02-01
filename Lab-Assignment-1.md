@@ -7,7 +7,7 @@ Mohammed Khaja Aejazuddin Aamer
 
 # **Objective**
 
-This Lab Assignment will introduces basics of python programming. There are four tasks in this Assignment.
+This Lab Assignment is about basics of python programming. There are four tasks in this Assignment.
 * Task 1 is to use the concept of loops for UMKC web Application login. 
 * Task 2 is to use functions to find the Middle word, Longest word in a sentence and reverse that sentence.
 * Task 3 is to find triplets from a given list.

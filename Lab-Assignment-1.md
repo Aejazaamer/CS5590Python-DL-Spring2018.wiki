@@ -19,3 +19,8 @@ This Lab Assignment is about basics of python programming. There are four tasks 
 * Datatypes are dynamic meaning errors are caught very fast.
 
 # **Configuration**
+
+
+
+# **Input/Output**
+1. 

@@ -23,5 +23,5 @@ This Lab Assignment is about basics of python programming. There are four tasks 
 
 
 # **Input/Output**
-1. ## Code for UMKC web application login
+1.  Code for UMKC web application login
 

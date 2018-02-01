@@ -1,12 +1,16 @@
 Welcome to the CS5590Python-DL-Fall2017 wiki!
 
 ***
-# Author
+# **Author**
 
 Mohammed Khaja Aejazuddin Aamer
 
-# Objective
+# **Objective**
 
 This Lab Assignment will introduces basics of python programming. There are four tasks in this Assignment.
-* Task 1 is to use the concept of loops. 
-* Task 2 is to use functions to find the 
+* Task 1 is to use the concept of loops for UMKC web Application login. 
+* Task 2 is to use functions to find the Middle word, Longest word in a sentence and reverse that sentence.
+* Task 3 is to find triplets from a given list.
+* Task 4 is to find common and not common items for two different lists.
+
+# **Features**

@@ -1,4 +1,4 @@
-Welcome to the CS5590Python-DL-Fall2017 wiki!
+![](https://drive.google.com/drive/folders/1ntQGcVH55QxCwe6FYzQFTQDVCK9Un6N1)Welcome to the CS5590Python-DL-Fall2017 wiki!
 
 ***
 # **Author**
@@ -47,4 +47,33 @@ while True:
         break `
 
 ### Output 
+
+
+
+## 2. Code to find the middle word, longest word and reverse the sentence.
+ 
+
+
+
+### Output
+
+
+## 3. Code to find triplets from a given list.
+
+`def find_triplets(m, n):            
+    value = True
+    
+for i in range(0, n - 2):      
+
+        for j in range(i + 1, n - 1):   #iterating j in i
+
+            for k in range(j + 1, n):   #iterating k in j
+
+                if (arr[i] + arr[j] + arr[k] == 0):     #arr is array of all values of i
+                    print(arr[i], arr[j], arr[k])
+
+number = input('enter your list:')
+arr = list(map(int, number.split()))
+n = len(arr)
+find_triplets(arr, n)`
 

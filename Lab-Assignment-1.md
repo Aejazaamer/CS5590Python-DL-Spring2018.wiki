@@ -3,7 +3,7 @@
 ***
 # **Author**
 
-Mohammed Khaja Aejazuddin Aamer
+By Mohammed Khaja Aejazuddin Aamer
 
 # **Objective**
 
@@ -19,10 +19,10 @@ This Lab Assignment is about basics of python programming. There are four tasks 
 * Datatypes are dynamic meaning errors are caught very fast.
 
 # **Configuration**
+* Python 3.6
 
 
-
-# **Input/Output**
+# Implementation
 ## 1.   Code for UMKC web application login
 
 `import re                                         
@@ -46,16 +46,10 @@ while True:
         print('\nPassword accepted!')
         break `
 
-### Output 
-
 
 
 ## 2. Code to find the middle word, longest word and reverse the sentence.
  
-
-
-
-### Output
 
 
 ## 3. Code to find triplets from a given list.
@@ -76,4 +70,5 @@ while True:
 arr = list(map(int, number.split()))
 n = len(arr)
 find_triplets(arr, n)`
+
 

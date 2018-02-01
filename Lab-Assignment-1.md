@@ -22,7 +22,7 @@ This Lab Assignment is about basics of python programming. There are four tasks 
 * Python 3.6
 
 # Input/Output(Screenshot)
-![](https://photos.google.com/photo/AF1QipPhc5EGhAAwiI5yPnMosFN-2LTXccT8J8GxnvJM)
+![hi](https://photos.google.com/photo/AF1QipPhc5EGhAAwiI5yPnMosFN-2LTXccT8J8GxnvJM)
 
 
 

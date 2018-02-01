@@ -21,6 +21,11 @@ This Lab Assignment is about basics of python programming. There are four tasks 
 # **Configuration**
 * Python 3.6
 
+# Input/Output(Screenshot)
+![](https://photos.google.com/photo/AF1QipPhc5EGhAAwiI5yPnMosFN-2LTXccT8J8GxnvJM)
+
+
+
 
 # Implementation
 ## 1.   Code for UMKC web application login

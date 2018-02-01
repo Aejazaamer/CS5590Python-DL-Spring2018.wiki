@@ -26,7 +26,9 @@ This Lab Assignment is about basics of python programming. There are four tasks 
 
 ![hello](https://photos.google.com/photo/AF1QipPcVyQVkDQKZ1KCVItMBdtTwzlZWGV490sGaHnN)
 
+[[https://photos.google.com/photo/AF1QipPcVyQVkDQKZ1KCVItMBdtTwzlZWGV490sGaHnN]]
 
+![](https://photos.google.com/photo/AF1QipPcVyQVkDQKZ1KCVItMBdtTwzlZWGV490sGaHnN)
 
 # Implementation
 ## 1.   Code for UMKC web application login

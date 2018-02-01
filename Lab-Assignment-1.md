@@ -14,3 +14,5 @@ This Lab Assignment is about basics of python programming. There are four tasks 
 * Task 4 is to find common and not common items for two different lists.
 
 # **Features**
+* A range of basic datatypes are available:Numbers,Strings,lists.
+* 

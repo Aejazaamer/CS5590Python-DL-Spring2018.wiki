@@ -1,4 +1,4 @@
-![](https://drive.google.com/drive/folders/1ntQGcVH55QxCwe6FYzQFTQDVCK9Un6N1)Welcome to the CS5590Python-DL-Fall2017 wiki!
+Welcome to the CS5590Python-DL-Fall2017 wiki!
 
 ***
 # **Author**
@@ -24,6 +24,7 @@ This Lab Assignment is about basics of python programming. There are four tasks 
 # Input/Output(Screenshot)
 ![hi](https://photos.google.com/photo/AF1QipPhc5EGhAAwiI5yPnMosFN-2LTXccT8J8GxnvJM)
 
+![hello](https://photos.google.com/photo/AF1QipPcVyQVkDQKZ1KCVItMBdtTwzlZWGV490sGaHnN)
 
 
 

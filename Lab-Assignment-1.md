@@ -73,7 +73,7 @@ Here we are iterating  through three variables and then use the concept of array
 
 ## 4.Code to find common and uncommon items from two lists
 here we use if else statements to cycle through two lists and find the common items.
-![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%201/Documentation/task2.png)
+![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%201/Documentation/task4.png)
 
 
 ***

@@ -78,8 +78,9 @@ here we use if else statements to cycle through two lists and find the common it
 
 # Deployment
 
-# Limitation
 
+# Limitation
+* Someone who is using python for the first time may find coding to be very tempting and may result in reduced performance and memory management.
 
 # References
 * https://www.python.org

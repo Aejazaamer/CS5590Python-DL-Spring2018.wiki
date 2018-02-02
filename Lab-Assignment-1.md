@@ -58,33 +58,25 @@ With the help of loops we are creating a set of conditions to be met for a UMKC 
 
 ***
 
-
-
-
 ## 2. Code to find the middle word, longest word and reverse the sentence.
+We are using functions for each of the task and calling that function at the end.Slicing and splitting operations are carried here.
+![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%201/Documentation/task2.png)
 
 
-
+***
 
 ## 3. Code to find triplets from a given list.
+Here we are iterating  through three variables and then use the concept of arrays to the result.
+![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%201/Documentation/task2.png)
 
-`def find_triplets(m, n):            
-    value = True`
-    
-`for i in range(0, n - 2):`     
+***
 
-        for j in range(i + 1, n - 1):   #iterating j in i
+## 4.Code to find common and uncommon items from two lists
+here we use if else statements to cycle through two lists and find the common items.
+![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%201/Documentation/task2.png)
 
-            for k in range(j + 1, n):   #iterating k in j
 
-                if (arr[i] + arr[j] + arr[k] == 0):     #arr is array of all values of i
-                    print(arr[i], arr[j], arr[k])`
-
-`number = input('enter your list:')
-arr = list(map(int, number.split()))
-n = len(arr)
-find_triplets(arr, n)`
-
+***
 
 # Deployment
 

@@ -21,7 +21,16 @@ This Lab Assignment is about basics of python programming. There are four tasks 
 # **Configuration**
 * Python 3.6
 
+
 # Input/Output(Screenshot)
+![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%201/Documentation/task1a.PNG)
+### Task 1 
+Here user is prompted for the right password until all the requirements are met.
+
+ 
+
+
+
 
 
 # Implementation

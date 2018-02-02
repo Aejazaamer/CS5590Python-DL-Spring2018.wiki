@@ -27,8 +27,23 @@ This Lab Assignment is about basics of python programming. There are four tasks 
 ### Task 1 
 Here user is prompted for the right password until all the requirements are met.
 
- 
+***
 
+![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%201/Documentation/Task%202a.png)
+### Task 2
+Here we find the middle word, longest word and the reverse of the sentence of user input.
+
+***
+
+![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%201/Documentation/task3a.png)
+### Task 3
+Here we find the triplets of given set of numbers.
+
+***
+
+ ![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%201/Documentation/task4a.png)
+### Task 4
+Few names of students are already given input in the program and with the help of lists we are finding students taking both course and students not common in both the courses.
 
 
 
@@ -36,26 +51,6 @@ Here user is prompted for the right password until all the requirements are met.
 # Implementation
 ## 1.   Code for UMKC web application login
 
-`import re                                         
-
-print('UMKC Web login\n')
-
-while True:                                        
-    inp = input('\nEnter a valid password:')       
-
-    if (len(inp) < 6 or len(inp) > 16):            #checking length of user input
-        print('Password should be between 6 and 16 characters.')
-    elif re.search('[0-9]', inp) is None:           #searching 0-9 in the user input
-        print('Password should have atleast one number')
-    elif re.search('[A-Z]', inp) is None:           #searching for upper case characters in user input
-        print('Password should have one upper case character')
-    elif re.search('[a-z]', inp) is None:           #searching for lower case characters in user input
-        print('Password should have one lower case character')
-    elif re.search('[$,@,!,*]', inp) is None:       #searching for special characters  in user input
-        print('Password should have one special character')
-    else:
-        print('\nPassword accepted!')
-        break `
 
 
 

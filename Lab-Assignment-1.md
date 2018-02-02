@@ -53,7 +53,7 @@ Few names of students are already given input in the program and with the help o
 # Implementation
 ## 1.   Code for UMKC web application login
 With the help of loops we are creating a set of conditions to be met for a UMKC web login.
-![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%201/Documentation/task1b.png)
+![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%201/Documentation/assg2.py)
 
 
 ***

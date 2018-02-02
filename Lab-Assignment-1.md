@@ -77,7 +77,7 @@ here we use if else statements to cycle through two lists and find the common it
 ***
 
 # Deployment
-
+* All the codes are written in Pycharm IDE and the code is added to GitHub through commit.All the related screenshots are placed in Documentation folder.
 
 # Limitation
 * Someone who is using python for the first time may find coding to be very tempting and may result in reduced performance and memory management.

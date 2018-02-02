@@ -67,8 +67,7 @@ We are using functions for each of the task and calling that function at the end
 
 ## 3. Code to find triplets from a given list.
 Here we are iterating  through three variables and then use the concept of arrays to the result.
-![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%201/Documentation/task2.png)
-
+![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%201/Documentation/task3.png)
 ***
 
 ## 4.Code to find common and uncommon items from two lists

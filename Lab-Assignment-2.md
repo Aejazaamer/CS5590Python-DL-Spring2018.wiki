@@ -23,7 +23,12 @@ Four Tasks are to performed and they are.
 
 
 # Deployment
+* The codes are written and executed in Pycharm. The codes are placed in source folder and the Output screenshots are kept in Documentation folder and uploaded in the GitHub.
 
 # Limitation
+* 
 
 # References
+* https://stackoverflow.com
+* https://www.python.org
+* www.tutorialspoint.com/python

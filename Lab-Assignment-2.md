@@ -7,4 +7,14 @@ By Mohammed Khaja Aejazuddin Aamer
 Four Tasks are to performed and they are.
 * We need to create a dictionary and ask the user to provide range of cost so that the various books that falls in the range can be displayed.
 * we are creating a contacts list and user is provided with a few option and he depending on his options certain tasks are performed.
-* 
+* A library management system is created using concept of classes and Object Oriented Programming.
+* Using numpy we are making a random vector of size 15 having integer values in the range of 0-20 and finding the most periodic value in that list.
+
+# Features
+
+# Configuration
+* Python 3.6 with numpy package
+
+# Input/Output(Screenshots)
+
+ 

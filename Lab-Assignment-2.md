@@ -11,6 +11,8 @@ Four Tasks are to performed and they are.
 * Using numpy we are making a random vector of size 15 having integer values in the range of 0-20 and finding the most periodic value in that list.
 
 # Features
+* Classes can be used for reusable part of the code.
+* Numpy package allows operation on large number of data meaning less code more efficient.
 
 # Configuration
 * Python 3.6 with numpy package

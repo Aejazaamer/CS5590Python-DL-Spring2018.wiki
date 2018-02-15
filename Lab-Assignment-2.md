@@ -42,7 +42,7 @@ We are using lists and dictionary and then iterating through the list to get the
 ![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%202/Documentation/task1.PNG)
 
 ## Task 2
-
+Here we are using dictionary and list and use the concept of nested dictionary in a list and using if else statements to get and update dictionary values.
 
 ![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%202/Documentation/task2.PNG)
 

@@ -32,16 +32,15 @@ Four Tasks are to performed and they are.
 
 # Implementation
 ## Task 1
-![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%202/Source/1.py)
 
 ## Task 2
-![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%202/Source/2.py)
+
 
 ## Task 3
-![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%202/Source/3.py)
+
 
 ## Task 4
-![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%202/Source/4.py)
+
 
 # Deployment
 * The codes are written and executed in Pycharm. The codes are placed in source folder and the Output screenshots are kept in Documentation folder and uploaded in the GitHub.

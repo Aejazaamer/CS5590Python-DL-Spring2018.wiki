@@ -62,7 +62,8 @@ Using numpy created a random integers from 0 - 20 and found out the mode value i
 * The codes are written and executed in Pycharm. The codes are placed in source folder and the Output screenshots are kept in Documentation folder and uploaded in the GitHub.
 
 # Limitation
-* 
+* There is no way to come out of nested loops either we have to use exception handling or insert nested loops in function and use return statement to terminate the function.
+* Attributes of an object controls its state and its behavior. If attribute is modified behavior changes.
 
 # References
 * https://stackoverflow.com

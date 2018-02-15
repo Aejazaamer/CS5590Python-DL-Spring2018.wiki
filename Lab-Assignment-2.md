@@ -18,6 +18,7 @@ Four Tasks are to performed and they are.
 # Input/Output(Screenshots)
 ## Task 1
 A range of cost input given by the user gives back a list of books which can by purchased from the book shop.
+
 ![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%202/Documentation/bookshop.PNG)
  
 ## Task 2

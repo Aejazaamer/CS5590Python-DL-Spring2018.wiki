@@ -17,17 +17,21 @@ Four Tasks are to performed and they are.
 
 # Input/Output(Screenshots)
 ## Task 1
+A range of cost input given by the user gives back a list of books which can by purchased from the book shop.
 ![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%202/Documentation/bookshop.PNG)
  
 ## Task 2
+A contact list is created and depending on user input certain operations are done.
 ![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%202/Documentation/cont1.PNG)
 ![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%202/Documentation/cont2.PNG)
 ![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%202/Documentation/cont3.PNG)
 
 ## Task 3
+Library system is created using the concept of classes in python.
 ![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%202/Documentation/library.PNG)
 
 ## Task 4
+Using numpy module we are finding periodic item in the list.
 ![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%202/Documentation/numpy.PNG)
 
 # Implementation

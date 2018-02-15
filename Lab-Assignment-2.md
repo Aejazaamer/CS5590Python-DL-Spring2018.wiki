@@ -16,7 +16,8 @@ Four Tasks are to performed and they are.
 * Python 3.6 with numpy package
 
 # Input/Output(Screenshots)
-
+## Task 1
+![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%202/Documentation/library.PNG)
  
 
 # Implementation

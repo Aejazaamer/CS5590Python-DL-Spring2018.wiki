@@ -37,9 +37,13 @@ Using numpy module we are finding periodic item in the list.
 
 # Implementation
 ## Task 1
+We are using lists and dictionary and then iterating through the list to get the dictionary values.
+
 ![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%202/Documentation/task1.PNG)
 
 ## Task 2
+
+
 ![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%202/Documentation/task2.PNG)
 
 ## Task 3

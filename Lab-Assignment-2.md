@@ -47,9 +47,13 @@ Here we are using dictionary and list and use the concept of nested dictionary i
 ![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%202/Documentation/task2.PNG)
 
 ## Task 3
+Using the concept of classes a library management system is created and some of the features of object programming are used such as inheritance, super call, multiple inheritance and a private data member.
+
 ![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%202/Documentation/task3.PNG)
 
 ## Task 4
+Using numpy created a random integers from 0 - 20 and found out the mode value in a list.
+
 ![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%202/Documentation/task4.PNG)
 
 # Deployment

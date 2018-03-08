@@ -39,17 +39,17 @@ Library system is created using the concept of classes in python.
 ## Task 1
 We are using lists and dictionary and then iterating through the list to get the dictionary values.
 
-![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%203/Source/1.py)
+![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%203/Documentation/task1.png)
 
 ## Task 2
 Here we are using dictionary and list and use the concept of nested dictionary in a list and using if else statements to get and update dictionary values.
 
-![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%203/Source/2.py)
+![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%203/Documentation/task2.png)
 
 ## Task 3
 Using the concept of classes a library management system is created and some of the features of object programming are used such as inheritance, super call, multiple inheritance and a private data member.
 
-![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%203/Source/3.py)
+![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%203/Documentation/task3.png)
 
 ## Task 4
 Using numpy created a random integers from 0 - 20 and found out the mode value in a list.

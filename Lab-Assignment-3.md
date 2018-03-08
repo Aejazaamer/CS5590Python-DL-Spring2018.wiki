@@ -5,10 +5,11 @@ By Mohammed Khaja Aejazuddin Aamer
 # Objectives
 
 Four Tasks are to performed and they are.
-*Applying linear Analysis from the selected data set which consists of two class.
-*Working on SVM on the data set from sci kit-learn using two different kernels.
-*Extracting summarized data from a random text.
-*share views on changes in value of k and how it affects accuracy.
+
+* Applying linear Analysis from the selected data set which consists of two class.
+* Working on SVM on the data set from sci kit-learn using two different kernels.
+* Extracting summarized data from a random text.
+* share views on changes in value of k and how it affects accuracy.
 
 # Features
 * Classes can be used for reusable part of the code.

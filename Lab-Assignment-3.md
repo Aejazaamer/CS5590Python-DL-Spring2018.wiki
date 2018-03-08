@@ -55,16 +55,18 @@ Four Tasks are to performed and they are.
 ![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%203/Documentation/task3.png)
 
 ## Task 4
-* 
+* We can think k as controlling shape of decision boundary.
+* when k = 1(small) we are making the region of prediction small and forcing our classifier to be blind. A small k provides more flexible fit which will have low bias and more variance.
+* when k = 50 will have smoother decision boundaries.
+* increasing k will decrease accuracy whereas reducing k will have more accuracy as we are testing on exact same data.
+
 
 # Deployment
 * The codes are written and executed in Pycharm. The codes are placed in source folder and the Output screenshots are kept in Documentation folder and uploaded in the GitHub.
 
 # Limitation
-* There is no way to come out of nested loops either we have to use exception handling or insert nested loops in function and use return statement to terminate the function.
-* Attributes of an object controls its state and its behavior. If attribute is modified behavior changes.
+*The nltk.Text docstring warns that it's more of a demonstration tool than an analysis tool
 
 # References
 * https://stackoverflow.com
 * https://www.python.org
-* www.tutorialspoint.com/python

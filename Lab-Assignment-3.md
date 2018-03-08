@@ -12,8 +12,8 @@ Four Tasks are to performed and they are.
 * share views on changes in value of k and how it affects accuracy.
 
 # Features
-* Classes can be used for reusable part of the code.
-* Numpy package allows operation on large number of data meaning less code more efficient.
+* nltk for classifying text.
+* feature selection models in sci-kit learn.
 
 # Configuration
 * Python 3.6 with numpy package
@@ -22,16 +22,15 @@ Four Tasks are to performed and they are.
 
 # Input/Output(Screenshots)
 ## Task 1
-A range of cost input given by the user gives back a list of books which can by purchased from the book shop.
 
 ![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%203/Documentation/1.png)
  
 ## Task 2
-A contact list is created and depending on user input certain operations are done.
+
 ![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%203/Documentation/2.png)
 
 ## Task 3
-Library system is created using the concept of classes in python.
+
 ![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%203/Documentation/3.png)
 
 

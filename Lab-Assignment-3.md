@@ -36,24 +36,26 @@ Four Tasks are to performed and they are.
 
 # Implementation
 ## Task 1
-We are using lists and dictionary and then iterating through the list to get the dictionary values.
+* LDA analysis makes discriminant function in order to maximize difference between groups of function whereas Logistic regression works like normal least square regression.
+* LDA is used mostly for categorization and logistic regression is used where odd ratios for variable are needed.
 
 ![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%203/Documentation/task1.png)
 
 ## Task 2
-Here we are using dictionary and list and use the concept of nested dictionary in a list and using if else statements to get and update dictionary values.
+* rbf kernel is best for the data set chosen.
+* linear kernel works best for data set is linearly separable and and RBF(Radial Function Kernel) for non- linear problems.
+* Our data set is non-linear hence RBF gives more accuracy for us.
+ 
 
 ![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%203/Documentation/task2.png)
 
 ## Task 3
-Using the concept of classes a library management system is created and some of the features of object programming are used such as inheritance, super call, multiple inheritance and a private data member.
+* Applying lemmatization on the text and selected top 5 words and then adding all the sentences with the top five repeated words. 
 
 ![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%203/Documentation/task3.png)
 
 ## Task 4
-Using numpy created a random integers from 0 - 20 and found out the mode value in a list.
-
-![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Lab%20Assignment%202/Documentation/task4.PNG)
+* 
 
 # Deployment
 * The codes are written and executed in Pycharm. The codes are placed in source folder and the Output screenshots are kept in Documentation folder and uploaded in the GitHub.

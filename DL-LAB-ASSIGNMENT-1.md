@@ -13,15 +13,22 @@ By Mohammed Khaja Aejazuddin Aamer
 * To modify hyperparameter and compare the outcomes.
 
 # Approaches
-
+* Taking sepal length and petal length and using it as a training by logistic regression which gives us  a output 
+in the form of binary 0 and 1.
 
 # Workflow
 
 
 # Datasets
 
+Iris dataset contains three rows which are:
+1. Petal length
+2. Sepal length 
+3. Virginia or Versicolor
+
 
 # Parameters
+
 
 
 # Discussion

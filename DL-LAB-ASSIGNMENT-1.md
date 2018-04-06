@@ -18,6 +18,7 @@ in the form of binary 0 and 1.
 
 # Workflow
 
+![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/DL%20Lab%20Assignment%201/Documentation/Screen%20Shot%202018-04-06%20at%2010.15.28%20AM.png)
 
 # Datasets
 

@@ -30,6 +30,8 @@ Iris dataset contains three rows which are:
 
 # Parameters
 
+* epoch and learning rate 
+* weight and bias
 
 
 # Discussion
@@ -37,4 +39,7 @@ Iris dataset contains three rows which are:
 ![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/DL%20Lab%20Assignment%201/Documentation/Screen%20Shot%202018-04-06%20at%202.43.04%20PM.png)
 
 ![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/DL%20Lab%20Assignment%201/Documentation/Screen%20Shot%202018-04-06%20at%202.43.44%20PM.png)
+
 # Conclusion
+
+With the selected iris dataset logistic regression is implemented and also hyper-parameter is changed and have studied the change in accuracy of the training set.

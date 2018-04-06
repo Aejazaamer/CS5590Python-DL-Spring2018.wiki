@@ -9,6 +9,8 @@ By Mohammed Khaja Aejazuddin Aamer
 
 # Objectives
 
+* To anticipate output from different input variables.
+* To modify hyperparameter and compare the outcomes.
 
 # Approaches
 

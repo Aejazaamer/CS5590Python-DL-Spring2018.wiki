@@ -34,6 +34,6 @@ Iris dataset contains three rows which are:
 
 # Discussion
 
-![](https://github.com/bharathkumarna/Python-Deep-Learning-Lab-Assignments/blob/master/Lab-4/documentation/Lab-4.pdf)
+![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/DL%20Lab%20Assignment%201/Documentation/Screen%20Shot%202018-04-06%20at%202.43.04%20PM.png)
 
 # Conclusion

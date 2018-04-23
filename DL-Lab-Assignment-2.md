@@ -21,7 +21,7 @@ By Mohammed Khaja Aejazuddin Aamer
 
 # Workflow
 
-![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/DL%20Lab%20Assignment%201/Documentation/Screen%20Shot%202018-04-06%20at%2010.15.28%20AM.png)
+![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/DL%20Lab%20Assignment%202/Documentation/graph%3Flarge_attrs_key%3D_too_large_attrs%26limit_attr_size%3D1024%26run%3D.png)
 
 # Datasets
 

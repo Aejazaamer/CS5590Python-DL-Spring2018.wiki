@@ -13,8 +13,11 @@ By Mohammed Khaja Aejazuddin Aamer
 * Use CNN and word Embeddings on tensor flow.
 
 # Approaches
-* Taking sepal length and petal length and using it as a training by logistic regression which gives us  a output 
-in the form of binary 0 and 1.
+* Enter >> python3 train.py ./data/consumer_complaints.csv.zip ./parameters.json at the terminal.
+* This is training the data.
+* Next we predict the data.
+* Enter >>python3 predict.py ./trained_model_1524502665/ ./data/small_samples.json
+
 
 # Workflow
 
@@ -22,15 +25,12 @@ in the form of binary 0 and 1.
 
 # Datasets
 
-Iris dataset contains three rows which are:
-1. Petal length
-2. Sepal length 
-3. Virginia or Versicolor
+*  Kaggle Consumer Finance Complaints
 
 
 # Parameters
 
-* epoch and learning rate 
+* learning rate 
 * weight and bias
 
 
@@ -41,5 +41,4 @@ Iris dataset contains three rows which are:
 ![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/DL%20Lab%20Assignment%201/Documentation/Screen%20Shot%202018-04-06%20at%202.43.44%20PM.png)
 
 # Conclusion
-
-With the selected iris dataset logistic regression is implemented and also hyper-parameter is changed and have studied the change in accuracy of the training set.
+* 

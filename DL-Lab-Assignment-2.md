@@ -36,9 +36,10 @@ By Mohammed Khaja Aejazuddin Aamer
 
 # Discussion
 
-![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/DL%20Lab%20Assignment%201/Documentation/Screen%20Shot%202018-04-06%20at%202.43.04%20PM.png)
+![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/DL%20Lab%20Assignment%202/Documentation/Screen%20Shot%202018-04-23%20at%2012.05.02%20PM.png)
 
-![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/DL%20Lab%20Assignment%201/Documentation/Screen%20Shot%202018-04-06%20at%202.43.44%20PM.png)
+![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/DL%20Lab%20Assignment%202/Documentation/Screen%20Shot%202018-04-23%20at%2012.07.43%20PM.png)
 
+![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/DL%20Lab%20Assignment%202/Documentation/Screen%20Shot%202018-04-23%20at%2012.07.55%20PM.png)
 # Conclusion
 * 

@@ -5,12 +5,12 @@ By Mohammed Khaja Aejazuddin Aamer
 
 # Introduction
 
- Logistic regression is a probabilistic classification model that operates over real-valued vector inputs. It allows more than two possible output categories.
+ This is an example of text classification using python and tensor flow.
 
 # Objectives
 
-* To anticipate output from different input variables.
-* To modify hyperparameter and compare the outcomes.
+* The reason for this task is to categorize Kaggle Consumer Finance Complaints into varying classes.
+* Use CNN and word Embeddings on tensor flow.
 
 # Approaches
 * Taking sepal length and petal length and using it as a training by logistic regression which gives us  a output 

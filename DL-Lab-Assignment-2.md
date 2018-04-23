@@ -41,5 +41,6 @@ By Mohammed Khaja Aejazuddin Aamer
 ![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/DL%20Lab%20Assignment%202/Documentation/Screen%20Shot%202018-04-23%20at%2012.07.43%20PM.png)
 
 ![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/DL%20Lab%20Assignment%202/Documentation/Screen%20Shot%202018-04-23%20at%2012.07.55%20PM.png)
+
 # Conclusion
-* 
+* Training metrics are not flat as we our using compact batch sizes.

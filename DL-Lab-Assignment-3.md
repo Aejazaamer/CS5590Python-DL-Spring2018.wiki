@@ -24,8 +24,8 @@ We start with low level features and then work up to more abstract layers consis
 
 # Parameters
 
-* 
-batch_size = 32 epochs = 2
+* batch_size = 32 epochs = 2
+
 
 
 # Discussion

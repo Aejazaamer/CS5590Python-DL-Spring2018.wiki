@@ -4,25 +4,27 @@ Objective: Design a simple cart pole and mountain car game without using Deep Q 
 
 Demo: CartPOle without DQN;
 
-
+![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Cartpole1.png)
 
 Here the cartpole is being utilized.
 
-
+![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/Cartpole2.png)
 
 Cartpole failure as it is falling down from the screen.
 
+![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/cartpole3.JPG)
 
 
 Here you can see that the values are not stable they are drastically changing.
 
 Mountain Car without DQN;
 
+![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/mountaincar1.JPG)
 
 
 This is the demo of the mountain car with no DQN.
 
-
+![](https://github.com/Aejazaamer/CS5590Python-DL-Spring2018/blob/master/mountaincar2.JPG)
 
 Here the results are pretty bad as all the values of sample and the rewards are negative.
 
